@@ -1,0 +1,13 @@
+# Review screenshots are remade by tools/shoot.js and tools/crops.js. Only the one-page sheet is kept.
+preview/*
+!preview/summer-sara-catalog-preview.jpg
+
+# Never commit these
+.env
+.env.*
+*.pem
+*.key
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
