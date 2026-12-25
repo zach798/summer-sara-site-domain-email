@@ -36,13 +36,31 @@ Prices are suggested prices until Sara sends her real ones.
 | Email | gardenhoe@summersarasupplies.com, forwarded to Sara's inbox | Not set up |
 | Contact form | Upgrade from "open email app" to a real send | Not started |
 
+## Motion and hidden extras
+
+These are on the `claude/scroll-animations-easter-eggs` branch until they are approved.
+
+| What | Where | How to see it |
+|---|---|---|
+| Blocks rise into place | Every page | Scroll |
+| A vine grows down the page edge | Home | Scroll |
+| Rings, bubbles and darting fish | Critter Room tank | Tap the water |
+| A wandering isopod | Any page | Wait about 15 seconds, then poke it |
+| The Goat Channel | Home TV | Turn the channel knob past the last piece |
+
+All of it switches off for visitors whose phone or computer is set to reduce motion. The code is in `tools/motion/`.
+
+![Motion preview](preview/summer-sara-motion-preview.jpg)
+
 ## Remake the launch build
 
 ```
-python3 tools/catalog_edits.py original/index.html site/index.html
+sh tools/build.sh
 ```
 
-Every change is an exact text swap, and the script stops if a swap does not match. Nothing else in the page moves.
+That runs two steps: `tools/catalog_edits.py` makes the catalog version from `original/`, then `tools/motion_edits.py` adds the motion layer. Every change is an exact text swap, and each script stops if a swap does not match. Nothing else in the page moves.
+
+To check the motion layer in a real browser, serve `site/` as shown below and run `node tools/motion_check.js http://127.0.0.1:8765 preview`.
 
 ## Remake the screenshots
 

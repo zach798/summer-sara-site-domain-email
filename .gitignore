@@ -1,6 +1,7 @@
 # Review screenshots are remade by tools/shoot.js and tools/crops.js. Only the one-page sheet is kept.
 preview/*
 !preview/summer-sara-catalog-preview.jpg
+!preview/summer-sara-motion-preview.jpg
 
 # Never commit these
 .env
