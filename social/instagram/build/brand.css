@@ -1,0 +1,7 @@
+/* Colors, fonts and the snake mark are copied from site/index.html. Nothing new. */
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Gochi+Hand&family=Shrikhand&display=swap");
+:root{--bg:#FFF3C4;--surface:#FFFBEA;--ink:#2B1D14;--muted:#6A5442;--line:#E3CF8F;--accent:#FF5FA8;--accent-text:#B8145F;--leaf:#7FCB83;--sun:#F4BD2E;--dark:#0F1912;--cream:#FFF0C7;
+--f-display:"Shrikhand","Cooper Black",Georgia,serif;--f-body:"Bricolage Grotesque","Avenir Next",system-ui,sans-serif;--f-hand:"Gochi Hand","Marker Felt",cursive}
+*{box-sizing:border-box}html,body{margin:0}
+.l1{font-family:var(--f-display);line-height:1}
+.l2{font-family:var(--f-body);font-weight:800;font-stretch:75%;letter-spacing:.46em;color:var(--accent-text);line-height:1}
