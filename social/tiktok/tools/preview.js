@@ -24,8 +24,8 @@ h1{font-family:Shrikhand;font-weight:400;font-size:64px;line-height:1}
 </style>
 <h1>TikTok setup kit</h1><div class=k>SUMMER SARA SUPPLIES &nbsp; NOTHING IS POSTED YET</div>
 <div class=top>
-<div class=av><img src="${img(path.join(root, 'profile/profile-a-wordmark.jpg'))}">A: wordmark (my pick)</div>
-<div class=av><img src="${img(path.join(root, 'profile/profile-b-terrarium.jpg'))}">B: real piece</div>
+<div class=av><img src="${img(path.join(root, 'profile/profile-a-wordmark.jpg'))}">A: wordmark. PICKED</div>
+<div class=av><img src="${img(path.join(root, 'profile/profile-b-terrarium.jpg'))}">B: real piece (spare)</div>
 <div class=card><div class=n>Summer Sara Supplies</div><div class=hd>@summersarasupplies</div>
 <div class=bio>Little living worlds, made by hand. Real plants only. No plastic, ever.</div>
 <div class=alt>Bio 2: Terrariums, moss jars and mounted ferns. Real plants, real dirt, lots of shrimp.<br>Bio 3: Real plants. Wild ideas. About ten projects going at all times.</div></div>

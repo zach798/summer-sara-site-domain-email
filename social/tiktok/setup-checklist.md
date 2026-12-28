@@ -67,6 +67,10 @@ Category (only asked if you switch to Business): TikTok does not publish the lis
 
 For each file in `videos/`: tap **+**, **Upload**, pick the video, add a sound (mood notes are in `README.md`), paste the caption from `README.md`, post. Space them a day or two apart. Do not post until Zach says go and Sara has checked the captions.
 
+## Decided
+
+- Profile image: the wordmark, `profile/profile-a-wordmark.jpg`. Zach's call, Dec 28, 2026. Use the same one on Instagram and Facebook.
+
 ## Open decisions
 
 | Decision | My pick |
@@ -74,7 +78,6 @@ For each file in `videos/`: tap **+**, **Upload**, pick the video, add a sound (
 | Which email and phone the account is registered under | The business address, once it is live. Until then, an address Zach controls, then change it in Settings. Each email and phone can only be on one TikTok account |
 | Handle if the first choice is taken | Try in the order above. Keep it the same on Instagram and Facebook |
 | Personal or Business | Personal now, Business once the domain is live |
-| Profile image | A, the wordmark. It still reads at thumbnail size. B is prettier but turns to green mush when small |
 | Bio | Option 1 |
 | Who checks plant and animal facts before posting | Sara. Every caption stays general until she does |
 

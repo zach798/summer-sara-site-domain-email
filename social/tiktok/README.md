@@ -15,8 +15,10 @@
 
 ## Profile image
 
-- **A, `profile-a-wordmark.jpg` (my pick).** The site's own wordmark: the snake mark, "Summer Sara" and "SUPPLIES", on the site's cream. Same fonts and colors as `site/index.html`. Reads at thumbnail size.
-- **B, `profile-b-terrarium.jpg`.** A square crop of `site/images/cake-dome.jpg`, a real piece. Pretty at full size, hard to read as a tiny circle.
+**Decided: A, the wordmark.** Zach's call, Dec 28, 2026.
+
+- **A, `profile-a-wordmark.jpg` (the one to use).** The site's own wordmark: the snake mark, "Summer Sara" and "SUPPLIES", on the site's cream. Same fonts and colors as `site/index.html`. Reads at thumbnail size.
+- **B, `profile-b-terrarium.jpg` (not picked, kept as a spare).** A square crop of `site/images/cake-dome.jpg`, a real piece. Pretty at full size, hard to read as a tiny circle.
 - Not offered: Sara's own photo. `site/images/sara.jpg` is only 312 x 416, too small to crop for this. Shot 8 on the shot list fixes that.
 
 ## The three videos
