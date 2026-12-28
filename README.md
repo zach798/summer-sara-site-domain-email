@@ -14,6 +14,7 @@ The website for Summer Sara Supplies: real-plant terrariums, moss-ball jars, mou
 | `original/` | The Dec 24 preview page, untouched. It has the cart and the sample entries. Kept so the launch build can be remade from it. |
 | `tools/` | The scripts that made the launch build and the review screenshots. |
 | `preview/` | One JPG showing the launch build. |
+| `content/from-sara/` | Raw photos and video from Sara, with a contact sheet and a list of what each file shows. Not on the site yet. |
 
 ## Catalog launch: what it means
 
