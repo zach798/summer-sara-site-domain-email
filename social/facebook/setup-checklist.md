@@ -13,11 +13,11 @@ Checked Dec 28, 2026. Meta's help pages would not open from this session (the ne
 - **[other sites]** only blogs say it. Meta does not publish it.
 - **[memory]** how the app worked last time anyone here saw it. Button names may have moved.
 
-## Open decisions (yours)
+## Decisions (1 is made, the rest are open)
 
 | # | Decision | My pick | Why |
 |---|---|---|---|
-| 1 | Whose profile owns the Page | You create it, then add Sara with full control | You are doing the setup and will link Instagram later. Sara still gets everything. Know that full control means either of you can remove the other [Meta]. |
+| 1 | Whose profile owns the Page | **Decided Dec 28, 2026: Zach creates it, then adds Sara with full control** | Zach's call. Full control means either of you can remove the other [Meta]. Part 3 has the steps. |
 | 2 | Profile image | A, the wordmark | It reads as a shop at thumbnail size and matches the site header. |
 | 3 | Cover | A, the Retro TV Desert | It is the showpiece and it is on the site home page. |
 | 4 | Bio | Option 1 | It is the site headline. One voice everywhere. |
