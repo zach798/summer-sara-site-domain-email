@@ -22,7 +22,8 @@ Each kit has a `preview.jpg`. Open that first.
 | Handle | `summersarasupplies`, then `summersarasupply`. On Instagram and TikTok there is a third try, `summer.sara.supplies`. Facebook ignores periods, so that one is not a different name there. |
 | Profile image | The snake S alone, `avatar.jpg`, same on all three |
 | Bio | `Little living worlds, made by hand. Real plants only. No plastic, ever.` It is 71 characters and fits all three limits. |
-| Sign-up email | `gardenhoe@summersarasupplies.com` |
+| Sign-up and login email | `social@summersarasupplies.com`, which forwards to Zach. Login codes come to him. Not shown in public. |
+| Public contact email | `gardenhoe@summersarasupplies.com`, which forwards to Sara |
 | Facebook Page owner | Zach creates it, then adds Sara with full control |
 | Facebook cover | The Retro TV Desert |
 | Facebook action button | Send message, until the site and email work |
@@ -31,7 +32,7 @@ Each kit has a `preview.jpg`. Open that first.
 
 ## What blocks sign-up and posting
 
-1. **The domain.** The sign-up email, the site link and the public email all depend on it. Until it is bought and the address forwards mail, the accounts cannot be opened under the business address. The sign-up codes land wherever that address forwards.
+1. **The domain.** The sign-up email, the site link and the public email all depend on it. Until it is bought and both forwards are set up, the accounts cannot be opened under the business address.
 2. **Sara's read.** Captions are written in her voice. Every plant and animal name is left out until she gives it.
 3. **Sara's full-size portrait.** The copy on the site is 312 x 416, too small to post.
 4. **The phone number for login codes.** Not decided. Whoever holds that phone gets the codes.

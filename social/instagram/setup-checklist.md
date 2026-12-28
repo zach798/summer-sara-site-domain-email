@@ -8,7 +8,7 @@ Open `preview.jpg` first to see how the profile will look.
 
 | Decision | Answer |
 |---|---|
-| Email the account is registered under | `gardenhoe@summersarasupplies.com`. Sign-up waits until the domain is bought and that address forwards mail. The sign-up code lands wherever it forwards. |
+| Email the account is registered under | `social@summersarasupplies.com`, which forwards to Zach, so the codes come to him. Sign-up waits until the domain is bought and the forward is set up. The public email on the profile stays `gardenhoe@summersarasupplies.com`. |
 | Profile image | The snake S alone, `../avatar.jpg`. Same file on all three platforms. |
 | Bio | One line, the same on all three platforms. See step 15. |
 | Reels | The three vertical cuts in `../tiktok/videos/`. The two framed landscape Reels were cut. See `reels/README.md`. |
@@ -26,7 +26,7 @@ Guess: the screen order below is from general knowledge of the app. Instagram's 
 
 1. Install Instagram from the App Store, or open it. If you are already logged in to another account: tap your profile, tap the name at the top, tap **Add Instagram account**, then **Create new account**.
 2. Tap **Create new account**.
-3. Enter `gardenhoe@summersarasupplies.com`. Type the code it sends. The code lands wherever that address forwards.
+3. Enter `social@summersarasupplies.com`. Type the code it sends. It comes to Zach.
 4. Password: make a new one and save it in the password manager, not in this repo.
 5. Birthday: use the real birthday of the person who owns the account. It is not shown publicly.
 6. **Name**, paste:

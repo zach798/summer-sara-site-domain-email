@@ -5,13 +5,13 @@ About five minutes. Nothing here is posted or live. Zach does the sign-up becaus
 ## Before you start
 
 - [ ] Save these to the iPhone camera roll: `../avatar.jpg` (the snake S) and the three files in `videos/`.
-- [ ] The account is registered under `gardenhoe@summersarasupplies.com`. Wait until the domain is bought and that address forwards mail. The code lands wherever it forwards.
+- [ ] The account is registered under `social@summersarasupplies.com`. That address forwards to Zach, so the codes come to him. Wait until the domain is bought and the forward is set up.
 
 ## Sign up
 
 1. App Store: get **TikTok**. Open it.
 2. Tap **Profile** (bottom right), then **Sign up**.
-3. Pick **Use phone or email**. Tap **Email** and enter `gardenhoe@summersarasupplies.com`.
+3. Pick **Use phone or email**. Tap **Email** and enter `social@summersarasupplies.com`.
 4. Enter the birthday of the person who owns the account. It is not shown on the profile.
 5. Type the code TikTok sends.
 6. Make a password. TikTok suggests 12 to 15 characters with upper case, lower case, numbers and symbols. Save it in the password manager.
@@ -73,7 +73,7 @@ For each file in `videos/`: tap **+**, **Upload**, pick the video, add a sound (
 
 | Decision | Answer |
 |---|---|
-| Email the account is registered under | `gardenhoe@summersarasupplies.com`. Each email can only be on one TikTok account. |
+| Email the account is registered under | `social@summersarasupplies.com`, which forwards to Zach. Each email can only be on one TikTok account. |
 | Personal or Business | Personal now, Business once the domain is live |
 | Profile image | The snake S alone, `../avatar.jpg`. Same file on all three platforms. |
 | Bio | The one line above |

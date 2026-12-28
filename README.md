@@ -36,6 +36,7 @@ Prices are suggested prices until Sara sends her real ones.
 | Domain | summersarasupplies.com | Not bought |
 | Hosting | Cloudflare, static site from `site/` | Not set up |
 | Email | gardenhoe@summersarasupplies.com, forwarded to Sara's inbox | Not set up |
+| Login email | social@summersarasupplies.com, forwarded to Zach. Only for social account sign-ups and login codes. Not shown in public. | Not set up |
 | Contact form | Upgrade from "open email app" to a real send | Not started |
 
 ## Remake the launch build
