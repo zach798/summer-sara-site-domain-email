@@ -41,4 +41,3 @@ crop(NEW + '03-pink-stem-plant-at-surface.jpg', 'posts/spares/spare-pink-stems.j
 crop(NEW + '07-baby-shrimp-closeup.jpg', 'posts/spares/spare-baby-shrimp.jpg', 0.5, 0.62)
 
 # Profile option B: square crop of the real photo of Sara from the site.
-crop(SITE + 'sara.jpg', 'profile/profile-b-sara.jpg', 0.5, 0.36, size=(1080, 1080))

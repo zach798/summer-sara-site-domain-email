@@ -28,9 +28,11 @@ Eight easy shots. Ten seconds each. Your phone is all you need.
 - A goat doing anything.
 - A baby shrimp.
 - Anything that just got planted, then the same thing a week later from the same spot.
+- Lifting the cake dome lid off, waiting, and setting it back.
+- Dunking a mounted plant on watering day.
 
 ## Three things Zach needs from you
 
 - The names of the plants and animals in the tank videos you already sent. We left every name out so nothing is wrong.
 - Was the full tank and the freshly planted tank the same tank on the same day? If yes, that is a before and after story.
-- A yes or no on the three captions in `README.md`.
+- A yes or no on the captions. Zach will send them to you.

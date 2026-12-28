@@ -6,7 +6,6 @@ C = 'content/from-sara/fish-tanks-and-shrimp/photos/'
 O = 'social/facebook/'
 # (source, crop box left/top/right/bottom, output size, output file)
 JOBS = [
-    (S+'cake-dome.jpg',      (0, 290, 1050, 1340),  (1080, 1080), 'profile/profile-b-cake-dome.jpg'),
     (S+'tv-closeup.jpg',     (0, 330, 1500, 989),   (1640, 720),  'cover/cover-a-tv-desert.jpg'),
     (C+'01-tank-full-grown-front.jpg', (0, 330, 2000, 1208), (1640, 720), 'cover/cover-b-planted-tank.jpg'),
     (S+'beekeeper.jpg',      (0, 20, 1050, 1332),   (1080, 1350), 'posts/post-1-meet-sara.jpg'),

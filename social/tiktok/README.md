@@ -7,17 +7,19 @@
 | File | What it is |
 |---|---|
 | `setup-checklist.md` | Sign-up steps, every field with the text to paste, account type pick, open decisions |
-| `profile/` | Two square profile images, 1080 x 1080 JPG |
+| `../avatar.jpg` | The profile image, shared by all three platforms |
 | `videos/` | Three vertical videos, 1080 x 1920, no sound, 3.4 to 4 MB each |
-| `shot-list-for-sara.md` | Eight vertical shots for Sara to film this week |
+| `../shot-list-for-sara.md` | Eight vertical shots for Sara to film this week |
 | `preview.jpg` | One sheet with all of it |
 | `tools/` | The scripts that made the images and videos |
 
 ## Profile image
 
-- **A, `profile-a-wordmark.jpg` (my pick).** The site's own wordmark: the snake mark, "Summer Sara" and "SUPPLIES", on the site's cream. Same fonts and colors as `site/index.html`. Reads at thumbnail size.
-- **B, `profile-b-terrarium.jpg`.** A square crop of `site/images/cake-dome.jpg`, a real piece. Pretty at full size, hard to read as a tiny circle.
-- Not offered: Sara's own photo. `site/images/sara.jpg` is only 312 x 416, too small to crop for this. Shot 8 on the shot list fixes that.
+Decided (Zach, Dec 28, 2026): the snake S alone, `../avatar.jpg`. It is the site's own mark on the site's cream, and it still reads as a tiny circle. The wordmark and terrarium options were cut.
+
+Sara's own photo would be a strong option later. `site/images/sara.jpg` is only 312 x 416, too small to crop for this. Shot 8 on the shot list fixes that.
+
+These three videos are also the Instagram Reels. One set of files for both.
 
 ## The three videos
 
@@ -85,6 +87,6 @@ FONT_DIR=fonts node social/tiktok/tools/render_text.js build
 social/tiktok/tools/build_videos.sh build .
 ```
 
-The profile JPGs and `preview.jpg` take two more small steps (convert `build/profile-a.png` to JPG, crop `site/images/cake-dome.jpg` square, grab one frame per video as `build/frame-01.jpg` to `frame-03.jpg`, then run `tools/preview.js build social/tiktok`).
+`preview.jpg` takes one more small step: grab one frame per video as `build/frame-01.jpg` to `frame-03.jpg`, then run `FONT_DIR=fonts node social/tiktok/tools/preview.js build social/tiktok`. The profile image is made by `social/tools/avatar.js`.
 
 On-screen text lives in `tools/onscreen-text.json`. Change a line there and rerun.

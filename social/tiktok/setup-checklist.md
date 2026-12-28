@@ -4,14 +4,14 @@ About five minutes. Nothing here is posted or live. Zach does the sign-up becaus
 
 ## Before you start
 
-- [ ] Save these to the iPhone camera roll: `profile/profile-a-wordmark.jpg` and the three files in `videos/`.
-- [ ] Decide which phone or email the account is registered under (see Open decisions).
+- [ ] Save these to the iPhone camera roll: `../avatar.jpg` (the snake S) and the three files in `videos/`.
+- [ ] The account is registered under `gardenhoe@summersarasupplies.com`. Wait until the domain is bought and that address forwards mail. The code lands wherever it forwards.
 
 ## Sign up
 
 1. App Store: get **TikTok**. Open it.
 2. Tap **Profile** (bottom right), then **Sign up**.
-3. Pick **Use phone or email**. Enter the one you chose.
+3. Pick **Use phone or email**. Tap **Email** and enter `gardenhoe@summersarasupplies.com`.
 4. Enter the birthday of the person who owns the account. It is not shown on the profile.
 5. Type the code TikTok sends.
 6. Make a password. TikTok suggests 12 to 15 characters with upper case, lower case, numbers and symbols. Save it in the password manager.
@@ -29,19 +29,21 @@ Profile, then **Edit profile**.
 | Username, first try | `summersarasupplies` |
 | Username, if taken | `summersarasupply` |
 | Username, if both taken | `summer.sara.supplies` |
-| Photo | **Change photo**, pick `profile-a-wordmark.jpg`, center it |
-| Bio | One of the three below |
+| Photo | **Change photo**, pick `avatar.jpg` (the snake S), center it |
+| Bio | The line below |
 
 Rules that matter (from TikTok's help pages, see Sources):
 - Name: up to 30 characters, can change once every 7 days. Ours is 20.
 - Username: letters, numbers, underscores and periods only. 2 to 24 characters. No period at the end. Can change once every 30 days, and changing it changes the profile link. So get it right the first time.
-- Bio: 80 characters. All three options fit. If the counter in the app shows a bigger number, the limit went up for that account. Leave the bio as is.
+- Bio: 80 characters. Ours is 71. If the counter in the app shows a bigger number, the limit went up for that account. Leave the bio as is.
 
-### Bio, pick one
+### Bio
 
-1. `Little living worlds, made by hand. Real plants only. No plastic, ever.` (71) **My pick.** Every word is from the site.
-2. `Terrariums, moss jars and mounted ferns. Real plants, real dirt, lots of shrimp.` (80) Says what she makes. Zero room to add anything.
-3. `Real plants. Wild ideas. About ten projects going at all times.` (63) The footer line from the site. Most personality, least clear about what she sells.
+Decided. The same line as Facebook and Instagram. Every word is from the site.
+
+```
+Little living worlds, made by hand. Real plants only. No plastic, ever.
+```
 
 Do not put the web address in the bio text yet. The site is not live.
 
@@ -55,7 +57,7 @@ New accounts start as Personal. The choice is whether to switch.
 | Link in bio | After 1,000 followers | After business verification (papers, up to 5 business days). Switching alone does not show the link |
 | Analytics | Yes | Yes, plus a web dashboard with scheduling |
 
-**My pick: stay Personal for now.** The only thing Business adds on day one is a category label and a contact section that does not show in public until the business is verified. The link is locked either way, and the site is not live anyway. Personal keeps every sound open.
+**Decided (Zach, Dec 28, 2026): stay Personal for now.** The only thing Business adds on day one is a category label and a contact section that does not show in public until the business is verified. The link is locked either way, and the site is not live anyway. Personal keeps every sound open.
 
 One honest catch: TikTok says videos that promote a brand should use Commercial Music Library sounds no matter the account type. So for anything that says "buy this", use a sound marked for commercial use or no music at all. Sara talking over the video is better than a song anyway.
 
@@ -67,15 +69,21 @@ Category (only asked if you switch to Business): TikTok does not publish the lis
 
 For each file in `videos/`: tap **+**, **Upload**, pick the video, add a sound (mood notes are in `README.md`), paste the caption from `README.md`, post. Space them a day or two apart. Do not post until Zach says go and Sara has checked the captions.
 
-## Open decisions
+## Decided (Zach, Dec 28, 2026)
+
+| Decision | Answer |
+|---|---|
+| Email the account is registered under | `gardenhoe@summersarasupplies.com`. Each email can only be on one TikTok account. |
+| Personal or Business | Personal now, Business once the domain is live |
+| Profile image | The snake S alone, `../avatar.jpg`. Same file on all three platforms. |
+| Bio | The one line above |
+
+## Still open
 
 | Decision | My pick |
 |---|---|
-| Which email and phone the account is registered under | The business address, once it is live. Until then, an address Zach controls, then change it in Settings. Each email and phone can only be on one TikTok account |
+| Phone number on the account, if any | Zach's call. Each phone can only be on one TikTok account |
 | Handle if the first choice is taken | Try in the order above. Keep it the same on Instagram and Facebook |
-| Personal or Business | Personal now, Business once the domain is live |
-| Profile image | A, the wordmark. It still reads at thumbnail size. B is prettier but turns to green mush when small |
-| Bio | Option 1 |
 | Who checks plant and animal facts before posting | Sara. Every caption stays general until she does |
 
 ## Sources and how sure this is

@@ -13,23 +13,30 @@ Checked Dec 28, 2026. Meta's help pages would not open from this session (the ne
 - **[other sites]** only blogs say it. Meta does not publish it.
 - **[memory]** how the app worked last time anyone here saw it. Button names may have moved.
 
-## Open decisions (yours)
+## Decided (Zach, Dec 28, 2026)
 
-| # | Decision | My pick | Why |
-|---|---|---|---|
-| 1 | Whose profile owns the Page | You create it, then add Sara with full control | You are doing the setup and will link Instagram later. Sara still gets everything. Know that full control means either of you can remove the other [Meta]. |
-| 2 | Profile image | A, the wordmark | It reads as a shop at thumbnail size and matches the site header. |
-| 3 | Cover | A, the Retro TV Desert | It is the showpiece and it is on the site home page. |
-| 4 | Bio | Option 1 | It is the site headline. One voice everywhere. |
-| 5 | Website and email on the Page now, or later | Later, when both work | A dead link on a new Page looks worse than no link. The text is below, ready to paste. |
-| 6 | Third username fallback | Drop `summer.sara.supplies` on Facebook | Facebook ignores periods in usernames [Meta], so it counts as the same name as `summersarasupplies`. If the first is taken, so is that one. |
-| 7 | Captions in Sara's voice ("I") | Yes, after Sara reads them | The site's Meet Sara page already speaks as her. She should still see her own words first. |
+| # | Decision | Answer |
+|---|---|---|
+| 1 | Whose profile owns the Page | You create it, then add Sara with full control. Know that full control means either of you can remove the other [Meta]. |
+| 2 | Profile image | The snake S alone, `../avatar.jpg`. Same file on all three platforms. |
+| 3 | Cover | The Retro TV Desert, `cover/cover-a-tv-desert.jpg`. The planted tank cover stays in the folder as a spare. |
+| 4 | Bio | One line, the same on all three platforms. See step 6. |
+| 5 | Action button | Send message, until the site and email work. |
+| 6 | Email for the business | `gardenhoe@summersarasupplies.com`, added to the Page once it forwards mail. |
+
+## Still open
+
+| Decision | My pick | Why |
+|---|---|---|
+| Website and email on the Page now, or later | Later, when both work | A dead link on a new Page looks worse than no link. The text is below, ready to paste. |
+| Third username fallback | Drop `summer.sara.supplies` on Facebook | Facebook ignores periods in usernames [Meta], so it counts as the same name as `summersarasupplies`. If the first is taken, so is that one. |
+| Captions in Sara's voice ("I") | Yes, after Sara reads them | The site's Meet Sara page already speaks as her. She should still see her own words first. |
 
 ## Part 1. Make the Page (iPhone, Facebook app)
 
 Meta's own steps: https://www.facebook.com/help/104002523024878 (it has an iPhone tab). The fields are confirmed [Meta]: Page name, Category, Bio, then profile picture and cover photo. The taps below are [memory].
 
-1. Save these to your phone's Photos first: your profile pick, your cover pick, and all five files in `posts/`.
+1. Save these to your phone's Photos first: `../avatar.jpg`, `cover/cover-a-tv-desert.jpg`, and all five files in `posts/`.
 2. Open Facebook. Tap **Menu** (your picture, bottom right).
 3. Tap **Pages**. Tap **Create** (or **+ Create new Page**). Tap **Get started**.
 4. **Page name.** Paste:
@@ -41,24 +48,15 @@ Meta's own steps: https://www.facebook.com/help/104002523024878 (it has an iPhon
    - Second: type `Home Decor`. Not confirmed it exists.
    - If neither shows: **Product/Service** [memory].
    - Do not pick a pet store category. She is not selling animals on the site.
-6. **Bio.** Paste one. Meta does not publish the limit. Blogs say 101 characters [other sites]. All three are under that. Trust the counter in the app.
-   - Option 1 (71 characters, my pick). Source: site headline plus the "Real plants only" badge, `site/index.html`.
-     ```
-     Little living worlds, made by hand. Real plants only. No plastic, ever.
-     ```
-   - Option 2 (89 characters). Source: site intro and guides section.
-     ```
-     Terrariums, moss jars and mounted ferns made from real plants. How-to guides coming soon.
-     ```
-   - Option 3 (63 characters). Source: site footer line, word for word.
-     ```
-     Real plants. Wild ideas. About ten projects going at all times.
-     ```
+6. **Bio.** Paste this. It is 71 characters. Meta does not publish the limit. Blogs say 101 [other sites]. Trust the counter in the app. Source: site headline plus the "Real plants only" badge, `site/index.html`.
+   ```
+   Little living worlds, made by hand. Real plants only. No plastic, ever.
+   ```
 7. Tap **Create**.
 8. The app walks you through extra screens. Order is [memory]:
-   - **Contact info, website, hours:** skip for now (decision 5). No address. No phone number. No hours.
-   - **Profile picture:** add `profile/profile-a-wordmark.jpg` (or B).
-   - **Cover photo:** add `cover/cover-a-tv-desert.jpg` (or B). Drag to center it if asked.
+   - **Contact info, website, hours:** skip for now. No address. No phone number. No hours.
+   - **Profile picture:** add `../avatar.jpg` (the snake S).
+   - **Cover photo:** add `cover/cover-a-tv-desert.jpg`. Drag to center it if asked.
    - **Connect WhatsApp:** skip.
    - **Invite friends:** skip until the five posts are up.
 9. Tap **Done**.
@@ -143,7 +141,7 @@ Or from Instagram [Meta: https://help.instagram.com/570895513091465]:
 
 | File | Size | Why |
 |---|---|---|
-| `profile/*.jpg` | 1080 x 1080 | Shows at 176 x 176 on computers and 196 x 196 on phones [Meta: https://www.facebook.com/help/125379114252045, flagged as an old page]. Shown as a circle [memory], so both options keep everything inside the circle. |
+| `../avatar.jpg` | 1080 x 1080 | Shows at 176 x 176 on computers and 196 x 196 on phones [Meta: https://www.facebook.com/help/125379114252045, flagged as an old page]. Shown as a circle [memory], so the snake sits well inside the circle. |
 | `cover/*.jpg` | 1640 x 720 | Shows at 820 x 312 on computers and 640 x 360 on phones [fb-answers: https://www.facebook.com/fb-answers/facebook-cover-photo-dimensions/]. This is 820 x 360 at double size. Computers trim a little off the top and bottom. Phones trim the sides. The middle is safe on both. No text on the cover, so nothing can get cut off. |
 | `posts/*.jpg` | 1080 x 1350 or 1080 x 1080 | 4:5 and 1:1 are Meta's feed shapes for ads [Meta: https://www.facebook.com/business/ads-guide/update/image]. Meta gives no size for plain posts. |
 
@@ -153,7 +151,7 @@ Meta says a cover loads fastest as an sRGB JPG, 851 x 315, under 100 KB [Meta, s
 
 - `photos/04-pail-shrimp-and-trimmings.jpg`: store brand on the pail. Skipped.
 - `photos/10` and `11` (tiny crab): soft, per the content README. Skipped.
-- `site/images/sara.jpg`: 312 x 416. Too small for a post or a profile image. Get the full-size file from Sara and it becomes the best Meet Sara post.
+- `site/images/sara.jpg`: 312 x 416. Too small for a post. Get the full-size file from Sara and it becomes the best Meet Sara post.
 - The four videos: sound removed. Good for a later post once Sara names what is in them.
 
 ## Remake the images
@@ -165,4 +163,4 @@ python3 social/facebook/build/crops.py
 node social/facebook/build/render.js
 ```
 
-`crops.py` only crops and resizes real photos. `render.js` draws the wordmark and the preview with the site's fonts (Shrikhand, Bricolage Grotesque), colors and snake mark, copied from `site/index.html`.
+`crops.py` only crops and resizes real photos. `render.js` draws the preview with the site's fonts (Shrikhand, Bricolage Grotesque) and colors, copied from `site/index.html`. The profile image is made by `social/tools/avatar.js`.

@@ -15,6 +15,7 @@ The website for Summer Sara Supplies: real-plant terrariums, moss-ball jars, mou
 | `tools/` | The scripts that made the launch build and the review screenshots. |
 | `preview/` | One JPG showing the launch build. |
 | `content/from-sara/` | Raw photos and video from Sara, with a contact sheet and a list of what each file shows. Not on the site yet. |
+| `social/` | Setup kits for Facebook, Instagram and TikTok: checklists, the profile image, first posts, videos, previews. No account exists yet and nothing is posted. |
 
 ## Catalog launch: what it means
 
